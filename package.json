@@ -11,7 +11,7 @@
   "license": "ISC",
   "type": "commonjs",
   "dependencies": {
-    "@pixiv/three-vrm": "^3.5.5",
+    "@pixiv/three-vrm": "^3.6.1",
     "electron": "^44.7.0"
   }
 }
